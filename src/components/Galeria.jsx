@@ -54,10 +54,10 @@ const Galeria = () => {
           {trabajos.map((item) => (
             <div 
               key={item.id} 
-              className={`group relative overflow-hidden bg-slate-900 border border-slate-200 ${item.span}`}
+              className={`group relative overflow-hidden bg-white border border-slate-200 flex flex-col ${item.span}`}
             >
               {/* Contenedor de imagen */}
-              <div className="aspect-[16/10] w-full overflow-hidden">
+              <div className="h-72 sm:h-80 w-full overflow-hidden bg-slate-900">
                 <img 
                   src={item.imagen} 
                   alt={item.titulo}

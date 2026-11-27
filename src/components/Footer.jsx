@@ -6,7 +6,7 @@ const Footer = () => {
           
           {/* Logo y Ubicación */}
           <div className="flex flex-col items-center md:items-start gap-4">
-            <img src="/logo.svg" alt="Maquinados Ismar" className="h-10 w-auto brightness-0 invert" />
+            <img src="/LOGO ISMAR PDF.svg" alt="Maquinados Ismar" className="h-10 w-auto brightness-0 invert" />
             <p className="text-slate-400 text-sm">Guadalajara, Jalisco</p>
           </div>
 

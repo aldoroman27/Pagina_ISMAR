@@ -12,6 +12,7 @@ const Navbar = () => {
     { name: 'Inicio', href: '#inicio' },
     { name: 'Nosotros', href: '#nosotros' },
     { name: 'Servicios', href: '#servicios' },
+    { name: 'Trabajos', href: '#galeria' },
     { name: 'Proceso', href: '#proceso' },
     { name: 'Contacto', href: '#contacto' },
   ];
