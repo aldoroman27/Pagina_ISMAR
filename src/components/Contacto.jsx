@@ -181,7 +181,7 @@ const Contacto = () => {
                       id="telefono"
                       name="telefono"
                       required
-                      placeholder="33 1234 5678"
+                      placeholder="33 45139440"
                       className="w-full bg-white border border-slate-300 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition-colors"
                     />
                   </div>
