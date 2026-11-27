@@ -5,7 +5,7 @@ const Contacto = () => {
   const [status, setStatus] = useState('idle'); // idle | submitting | success | error
 
   // Configura aquí los datos reales del cliente
-  const whatsappNumber = "523312345678";
+  const whatsappNumber = "523345139440";
   const whatsappMessage = "Hola, me gustaría cotizar una pieza con Maquinados Ismar.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
   const emailDestino = "contacto@maquinadosismar.com";
@@ -181,7 +181,7 @@ const Contacto = () => {
                       id="telefono"
                       name="telefono"
                       required
-                      placeholder="33 45139440"
+                      placeholder="+52 33 12346578"
                       className="w-full bg-white border border-slate-300 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition-colors"
                     />
                   </div>
