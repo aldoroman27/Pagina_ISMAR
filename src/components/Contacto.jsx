@@ -6,7 +6,7 @@ const Contacto = () => {
 
   // Configura aquí los datos reales del cliente
   const whatsappNumber = "523345139440";
-  const whatsappMessage = "Hola, me gustaría cotizar una pieza con Maquinados Ismar.";
+  const whatsappMessage = "Hola buen día, me gustaría cotizar una pieza con Maquinados Ismar.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
   const emailDestino = "contacto@maquinadosismar.com";
   const formspreeEndpoint = "https://formspree.io/f/TU_ENDPOINT_DE_FORMSPREE";
